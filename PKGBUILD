@@ -2,11 +2,11 @@
 
 _pkgname=unlock-netease-music
 pkgname=${_pkgname}-git
-pkgver=0.24.1.r7.g595ba6d
+pkgver=0.28.0.r36.g39e21bf
 pkgrel=1
 pkgdesc="Revive unavailable songs for Netease Cloud Music"
 arch=('i686' 'x86_64')
-url="https://github.com/nondanee/UnblockNeteaseMusic"
+url="https://github.com/UnblockNeteaseMusic/server"
 license=('MIT')
 depends=('nodejs')
 makedepends=('git')

@@ -8,9 +8,10 @@ Type=simple
 PIDFile=/var/run/UnblockNeteaseMusic.pid
 StandardOutput=null
 WorkingDirectory=/opt/UnblockNeteaseMusic/
-ExecStart=node app.js -s -e http://music.163.com 
+ExecStart=node app.js -o bilibili ytdlp pyncmd kugou kuwo 
 RestartPreventExitStatus=23
 Restart=always
+Environment="ENABLE_LOCAL_VIP=svip"
 
 [Install]
 WantedBy=multi-user.target
